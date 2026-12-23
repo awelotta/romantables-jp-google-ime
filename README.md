@@ -17,3 +17,6 @@ Features:
   - Consequently `hwwa` and `twwa` map to ホァ and トァ, etc.
   - Similarly, `tyi` maps to ティ, and `tyya` maps to テャ, etc.
 - ワヰヱヲ is `wawiwewo`. Use `ww` for stuff like ウァウィウェウォ (`wwawwiwwewwo`)
+
+## `build_romantable_claude_me_2.0.py`
+This is the script that I had Claude write and then I subsequently rewrote to generate all 1500 lines of this romantable ! :) May be useful for generating your own and changing rules.
