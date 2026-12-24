@@ -1,5 +1,5 @@
 # romantables-jp-google-ime
-Romanization tables for use with Google Japanese IME
+Romanization tables for use with Google Japanese IME.
 
 ## `rom_ainu_gairaigo`
 Features:
@@ -20,3 +20,6 @@ Features:
 
 ## `build_romantable_claude_me_2.0.py`
 This is the script that I had Claude write and then I subsequently rewrote to generate all 1500 lines of this romantable ! :) May be useful for generating your own and changing rules.
+
+## Installation
+Assuming you already have Google JP IME, right click on the IME icon in the taskbar and click on Properties. On the window that pops up, click on "Customize..." next to "Romaji Table" > Edit > Import from file..., and then select the `rom_ainu_gairaigo.txt` file.
