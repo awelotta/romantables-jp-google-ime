@@ -21,5 +21,15 @@ Features:
 ## `build_romantable_claude_me_2.0.py`
 This is the script that I had Claude write and then I subsequently rewrote to generate all 1500 lines of this romantable ! :) May be useful for generating your own and changing rules.
 
+## ``rom_toweruty.txt``
+```
+とｗｅｒｔｙｕｉｏｐ
+ａｓかんーｈてｋた゛
+きのはっ小ｎｍ,.に
+```
+- ゛ is prefix dakuten
+- 小 is postfix small kana (todo: doesn't work for all kanas)
+- "u" is inserted in consonant clusters (for example `sru` becomes する), except `y`. double consonants don't geminate
+
 ## Installation
 Assuming you already have Google JP IME. Download the `rom_ainu_gairaigo.txt` file. Right click on the IME icon in the taskbar and click on Properties. On the window that pops up, click on "Customize..." next to "Romaji Table" > Edit > Import from file..., and then select the `rom_ainu_gairaigo.txt` file.
